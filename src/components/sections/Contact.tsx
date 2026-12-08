@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, Check, Mail, Phone } from "lucide-react";
+import { ArrowRight, Check, Mail } from "lucide-react";
 import { useRef, useState, type FormEvent } from "react";
 import Reveal from "@/components/ui/Reveal";
 import { useLocaleContext } from "@/components/LocaleProvider";
@@ -93,13 +93,6 @@ export default function Contact() {
                 <div>
                   <b>{c.emailLabel}</b>
                   <span>{shared.email}</span>
-                </div>
-              </a>
-              <a className="contact__row" href={`tel:${shared.phone}`}>
-                <Phone size={18} aria-hidden="true" />
-                <div>
-                  <b>{c.phoneLabel}</b>
-                  <span>{shared.phoneDisplay}</span>
                 </div>
               </a>
             </div>

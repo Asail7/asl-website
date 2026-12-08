@@ -93,7 +93,6 @@ export default async function LocaleLayout({
         url: `${base}/${typed}`,
         image: `${base}/og.png`,
         email: shared.email,
-        telephone: shared.phone,
         areaServed: "SA",
         knowsLanguage: ["ar", "en"],
         address: { "@type": "PostalAddress", addressLocality: "Riyadh", addressCountry: "SA" },

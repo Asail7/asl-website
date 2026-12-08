@@ -348,8 +348,6 @@
       "directTitle": "أو تواصل مباشرة",
       "email": "asl.dev69@gmail.com",
       "emailLabel": "البريد الإلكتروني",
-      "phone": "+966 54 760 2559",
-      "phoneLabel": "الجوال",
       "responseNote": "الرد خلال ٢٤ ساعة عمل",
       "fields": {
         "name": { "label": "الاسم", "placeholder": "اسمك الكامل" },
@@ -763,8 +761,6 @@
       "directTitle": "Or reach us directly",
       "email": "asl.dev69@gmail.com",
       "emailLabel": "Email",
-      "phone": "+966 54 760 2559",
-      "phoneLabel": "Phone",
       "responseNote": "Reply within 1 business day",
       "fields": {
         "name": { "label": "Name", "placeholder": "Your full name" },
@@ -818,12 +814,11 @@
 
   "shared": {
     "social": [
-      { "label": "GitHub", "href": "https://github.com/Asail7" },
-      { "label": "LinkedIn", "href": "https://www.linkedin.com/in/asail7/" }
+      { "label": "Instagram", "href": "https://www.instagram.com/asldev0/" },
+      { "label": "X", "href": "https://x.com/asldev0" },
+      { "label": "TikTok", "href": "https://www.tiktok.com/@asldev0" }
     ],
     "siteUrl": "https://asl.example.com",
-    "email": "asl.dev69@gmail.com",
-    "phone": "+966547602559",
-    "phoneDisplay": "+966 54 760 2559"
+    "email": "asl.dev69@gmail.com"
   }
 }
