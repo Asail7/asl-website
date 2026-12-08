@@ -1,6 +1,7 @@
 "use client";
 
 import { ArrowUp, Instagram } from "lucide-react";
+import Image from "next/image";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import { useLocaleContext } from "@/components/LocaleProvider";
 
@@ -32,9 +33,8 @@ export default function Footer() {
       <div className="container">
         <div className="footer__top">
           <div className="footer__brand">
-            <span className="brand">
-              ASL
-              <i className="brand__dot" aria-hidden="true" />
+            <span className="brand brand--logo">
+              <Image className="brand__img" src="/logo.png" width={386} height={300} alt="ASL" />
             </span>
             <p className="footer__tagline">{t.footer.tagline}</p>
           </div>

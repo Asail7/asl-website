@@ -1,6 +1,7 @@
 "use client";
 
 import { ArrowRight } from "lucide-react";
+import Image from "next/image";
 import { useCallback, useEffect, useState } from "react";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import { useLocaleContext } from "@/components/LocaleProvider";
@@ -49,9 +50,8 @@ export default function Navbar() {
     <>
       <header className={`nav${scrolled ? " nav--scrolled" : ""}`}>
         <div className="container nav__inner">
-          <a className="brand" href="#top" aria-label="ASL">
-            ASL
-            <i className="brand__dot" aria-hidden="true" />
+          <a className="brand brand--logo" href="#top" aria-label="ASL">
+            <Image className="brand__img" src="/logo.png" width={386} height={300} alt="ASL" priority />
           </a>
 
           <nav aria-label={t.nav.menuTitle}>
@@ -94,9 +94,8 @@ export default function Navbar() {
 
       <div className="menu" id="mobile-menu" data-open={open} aria-hidden={!open}>
         <div className="container nav__inner">
-          <a className="brand" href="#top" onClick={close}>
-            ASL
-            <i className="brand__dot" aria-hidden="true" />
+          <a className="brand brand--logo" href="#top" onClick={close}>
+            <Image className="brand__img" src="/logo.png" width={386} height={300} alt="ASL" />
           </a>
           <span />
           <div className="nav__end">
